@@ -1,0 +1,1 @@
+This is a plain text file used to trigger PDF validation in the research request upload test.
